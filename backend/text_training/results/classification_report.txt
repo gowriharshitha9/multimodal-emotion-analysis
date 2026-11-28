@@ -1,0 +1,21 @@
+TEXT EMOTION MODEL EVALUATION REPORT
+Model ID: SamLowe/roberta-base-go_emotions
+Dataset: GoEmotions (google-research-datasets/go_emotions, simplified test set)
+Test Samples Evaluated: 5427
+Exact Measured Test Accuracy: 68.47%
+Macro F1: 0.6193
+Weighted F1: 0.6832
+
+              precision    recall  f1-score   support
+
+       angry       0.62      0.48      0.54       703
+     disgust       0.51      0.49      0.50        84
+        fear       0.67      0.67      0.67        90
+       happy       0.82      0.81      0.81      2054
+         sad       0.59      0.62      0.60       317
+    surprise       0.58      0.53      0.56       573
+     neutral       0.61      0.70      0.65      1606
+
+    accuracy                           0.68      5427
+   macro avg       0.63      0.61      0.62      5427
+weighted avg       0.69      0.68      0.68      5427

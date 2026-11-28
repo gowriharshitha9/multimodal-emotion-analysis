@@ -1,0 +1,33 @@
+# Python & Virtual Environment
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.dll
+*.lib
+*.exe
+
+# Node / React
+node_modules/
+frontend/dist/
+*.node
+
+# Large Model Weights & Datasets
+*.pt
+*.pth
+*.joblib
+*.bin
+*.safetensors
+*.h5
+*.zip
+*.csv
+*.wav
+*.webm
+backend/voice_dataset/
+backend/personal_face_dataset/*/*
+!backend/personal_face_dataset/*/.gitkeep
+
+# OS & Editor files
+.DS_Store
+.vscode/

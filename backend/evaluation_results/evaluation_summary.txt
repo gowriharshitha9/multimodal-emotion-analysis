@@ -1,0 +1,44 @@
+======================================================================
+MULTIMODAL EMOTION ANALYSIS PROJECT — CONSOLIDATED EVALUATION SUMMARY
+======================================================================
+
+--- 1. SPEECH EMOTION RECOGNITION (RAVDESS) ---
+Model ID: Dpngtm/wav2vec2-emotion-recognition
+Dataset: RAVDESS (Held-out 260 samples across 5 test actors)
+Accuracy: 75.00%
+Macro F1: 0.7377
+Weighted F1: 0.7385
+
+--- 2. FACIAL EMOTION RECOGNITION (FER2013) ---
+Model ID: trpakov/vit-face-expression
+Dataset: FER2013 (privateTest split)
+Test Samples: 3589
+Accuracy: 71.75%
+Macro F1: 0.7107
+Weighted F1: 0.7183
+
+--- 3. TEXT EMOTION RECOGNITION (GoEmotions) ---
+Model ID: SamLowe/roberta-base-go_emotions
+Dataset: GoEmotions (simplified test set)
+Test Samples: 5427
+Accuracy: 68.47%
+Macro F1: 0.6193
+Weighted F1: 0.6832
+
+--- 4. MULTIMODAL COMBINATIONS (Text, Face, Speech Combinations) ---
+Combination [text_face]:
+  Status: not_available
+  Reason: Matched multimodal evaluation dataset is not available in the project. Single-modality benchmark datasets (RAVDESS audio, FER2013 images, GoEmotions text) do not contain aligned triplets for identical test samples.
+
+Combination [text_speech]:
+  Status: not_available
+  Reason: Matched multimodal evaluation dataset is not available in the project. Single-modality benchmark datasets (RAVDESS audio, FER2013 images, GoEmotions text) do not contain aligned triplets for identical test samples.
+
+Combination [face_speech]:
+  Status: not_available
+  Reason: Matched multimodal evaluation dataset is not available in the project. Single-modality benchmark datasets (RAVDESS audio, FER2013 images, GoEmotions text) do not contain aligned triplets for identical test samples.
+
+Combination [text_face_speech]:
+  Status: not_available
+  Reason: Matched multimodal evaluation dataset is not available in the project. Single-modality benchmark datasets (RAVDESS audio, FER2013 images, GoEmotions text) do not contain aligned triplets for identical test samples.
+

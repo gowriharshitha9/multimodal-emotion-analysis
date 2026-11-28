@@ -1,0 +1,21 @@
+VOICE EMOTION MODEL EVALUATION REPORT
+Model ID: Dpngtm/wav2vec2-emotion-recognition
+Dataset: RAVDESS (Audio_Speech_Actors_01-24)
+Held-out Test Actors: [1, 9, 12, 17, 19] (260 samples)
+Exact Measured Test Accuracy: 75.38%
+Macro F1: 0.7450
+Weighted F1: 0.7442
+
+              precision    recall  f1-score   support
+
+       angry       0.90      0.90      0.90        40
+     disgust       0.94      0.82      0.88        40
+        fear       0.64      0.90      0.75        40
+       happy       0.79      0.47      0.59        40
+     neutral       0.61      1.00      0.75        20
+         sad       0.82      0.45      0.58        40
+    surprise       0.68      0.85      0.76        40
+
+    accuracy                           0.75       260
+   macro avg       0.77      0.77      0.74       260
+weighted avg       0.78      0.75      0.74       260

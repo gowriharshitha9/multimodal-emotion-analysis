@@ -1,0 +1,35 @@
+{
+  "text": {
+    "dataset": "GoEmotions (simplified test set)",
+    "samples": 5427,
+    "accuracy": 0.6847245255205454,
+    "accuracy_percentage": 68.47,
+    "macro_precision": 0.630303628884726,
+    "macro_recall": 0.6122883763036199,
+    "macro_f1": 0.619343193271658,
+    "weighted_f1": 0.6831822059784188,
+    "source_file": "backend\\text_training\\results\\final_metrics.json"
+  },
+  "face": {
+    "dataset": "FER2013 (privateTest split)",
+    "samples": 3589,
+    "accuracy": 0.7174700473669546,
+    "accuracy_percentage": 71.75,
+    "macro_precision": 0.7120932277269445,
+    "macro_recall": 0.7100945009387367,
+    "macro_f1": 0.7106713971070315,
+    "weighted_f1": 0.7183433461075774,
+    "source_file": "backend\\face_training\\results\\final_metrics.json"
+  },
+  "speech": {
+    "dataset": "RAVDESS (Audio_Speech_Actors_01-24, held-out test split)",
+    "samples": 260,
+    "accuracy": 0.75,
+    "accuracy_percentage": 75.0,
+    "macro_precision": 0.7621402804539217,
+    "macro_recall": 0.7678571428571429,
+    "macro_f1": 0.7377356926059627,
+    "weighted_f1": 0.7385405360931345,
+    "source_file": "backend\\voice_training\\results\\final_metrics_improved.json"
+  }
+}

@@ -1,0 +1,21 @@
+FACIAL EMOTION MODEL EVALUATION REPORT
+Model ID: trpakov/vit-face-expression
+Dataset: FER2013 (Aaryan333/fer2013_train_publicTest_privateTest, privateTest set)
+Test Images Evaluated: 3589
+Exact Measured Test Accuracy: 71.75%
+Macro F1: 0.7107
+Weighted F1: 0.7183
+
+              precision    recall  f1-score   support
+
+       angry       0.63      0.64      0.63       491
+     disgust       0.75      0.76      0.76        55
+        fear       0.61      0.56      0.59       528
+       happy       0.91      0.90      0.90       879
+         sad       0.56      0.62      0.59       594
+    surprise       0.83      0.80      0.82       416
+     neutral       0.70      0.68      0.69       626
+
+    accuracy                           0.72      3589
+   macro avg       0.71      0.71      0.71      3589
+weighted avg       0.72      0.72      0.72      3589

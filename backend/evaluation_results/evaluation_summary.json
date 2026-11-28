@@ -1,0 +1,631 @@
+{
+  "text": {
+    "model_id": "SamLowe/roberta-base-go_emotions",
+    "dataset": "GoEmotions (simplified test set)",
+    "test_samples_count": 5427,
+    "overall_accuracy": 0.6847245255205454,
+    "overall_accuracy_percentage": 68.47,
+    "macro_f1": 0.619343193271658,
+    "weighted_f1": 0.6831822059784188,
+    "canonical_emotions": [
+      "angry",
+      "disgust",
+      "fear",
+      "happy",
+      "sad",
+      "surprise",
+      "neutral"
+    ],
+    "classification_report": {
+      "angry": {
+        "precision": 0.6194852941176471,
+        "recall": 0.4793741109530583,
+        "f1-score": 0.5404971932638332,
+        "support": 703.0
+      },
+      "disgust": {
+        "precision": 0.5125,
+        "recall": 0.4880952380952381,
+        "f1-score": 0.5,
+        "support": 84.0
+      },
+      "fear": {
+        "precision": 0.6741573033707865,
+        "recall": 0.6666666666666666,
+        "f1-score": 0.6703910614525139,
+        "support": 90.0
+      },
+      "happy": {
+        "precision": 0.8204747774480712,
+        "recall": 0.8076923076923077,
+        "f1-score": 0.8140333660451423,
+        "support": 2054.0
+      },
+      "sad": {
+        "precision": 0.5945121951219512,
+        "recall": 0.6151419558359621,
+        "f1-score": 0.6046511627906976,
+        "support": 317.0
+      },
+      "surprise": {
+        "precision": 0.5831739961759083,
+        "recall": 0.5322862129144852,
+        "f1-score": 0.5565693430656934,
+        "support": 573.0
+      },
+      "neutral": {
+        "precision": 0.6078218359587181,
+        "recall": 0.6967621419676214,
+        "f1-score": 0.6492602262837249,
+        "support": 1606.0
+      },
+      "accuracy": 0.6847245255205454,
+      "macro avg": {
+        "precision": 0.630303628884726,
+        "recall": 0.6122883763036199,
+        "f1-score": 0.6193431932716579,
+        "support": 5427.0
+      },
+      "weighted avg": {
+        "precision": 0.6860619948698305,
+        "recall": 0.6847245255205454,
+        "f1-score": 0.6831822059784188,
+        "support": 5427.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        337,
+        17,
+        7,
+        61,
+        27,
+        27,
+        227
+      ],
+      [
+        13,
+        41,
+        2,
+        8,
+        5,
+        3,
+        12
+      ],
+      [
+        4,
+        2,
+        60,
+        4,
+        10,
+        1,
+        9
+      ],
+      [
+        40,
+        2,
+        6,
+        1659,
+        33,
+        53,
+        261
+      ],
+      [
+        24,
+        1,
+        3,
+        23,
+        195,
+        16,
+        55
+      ],
+      [
+        16,
+        5,
+        5,
+        66,
+        18,
+        305,
+        158
+      ],
+      [
+        110,
+        12,
+        6,
+        201,
+        40,
+        118,
+        1119
+      ]
+    ],
+    "confusion_matrix_normalized": [
+      [
+        0.4793741109530583,
+        0.02418207681365576,
+        0.00995732574679943,
+        0.08677098150782361,
+        0.03840682788051209,
+        0.03840682788051209,
+        0.3229018492176387
+      ],
+      [
+        0.15476190476190477,
+        0.4880952380952381,
+        0.023809523809523808,
+        0.09523809523809523,
+        0.05952380952380952,
+        0.03571428571428571,
+        0.14285714285714285
+      ],
+      [
+        0.044444444444444446,
+        0.022222222222222223,
+        0.6666666666666666,
+        0.044444444444444446,
+        0.1111111111111111,
+        0.011111111111111112,
+        0.1
+      ],
+      [
+        0.019474196689386564,
+        0.0009737098344693282,
+        0.0029211295034079843,
+        0.8076923076923077,
+        0.016066212268743916,
+        0.025803310613437196,
+        0.12706913339824732
+      ],
+      [
+        0.07570977917981073,
+        0.0031545741324921135,
+        0.00946372239747634,
+        0.07255520504731862,
+        0.6151419558359621,
+        0.050473186119873815,
+        0.17350157728706625
+      ],
+      [
+        0.027923211169284468,
+        0.008726003490401396,
+        0.008726003490401396,
+        0.11518324607329843,
+        0.031413612565445025,
+        0.5322862129144852,
+        0.2757417102966841
+      ],
+      [
+        0.0684931506849315,
+        0.007471980074719801,
+        0.0037359900373599006,
+        0.12515566625155666,
+        0.024906600249066,
+        0.07347447073474471,
+        0.6967621419676214
+      ]
+    ]
+  },
+  "face": {
+    "model_id": "trpakov/vit-face-expression",
+    "dataset": "FER2013 (privateTest split)",
+    "test_samples_count": 3589,
+    "overall_accuracy": 0.7174700473669546,
+    "overall_accuracy_percentage": 71.75,
+    "macro_f1": 0.7106713971070315,
+    "weighted_f1": 0.7183433461075774,
+    "canonical_emotions": [
+      "angry",
+      "disgust",
+      "fear",
+      "happy",
+      "sad",
+      "surprise",
+      "neutral"
+    ],
+    "classification_report": {
+      "angry": {
+        "precision": 0.626,
+        "recall": 0.6374745417515275,
+        "f1-score": 0.6316851664984864,
+        "support": 491.0
+      },
+      "disgust": {
+        "precision": 0.75,
+        "recall": 0.7636363636363637,
+        "f1-score": 0.7567567567567568,
+        "support": 55.0
+      },
+      "fear": {
+        "precision": 0.6081632653061224,
+        "recall": 0.5643939393939394,
+        "f1-score": 0.5854616895874263,
+        "support": 528.0
+      },
+      "happy": {
+        "precision": 0.9073226544622426,
+        "recall": 0.9021615472127418,
+        "f1-score": 0.9047347404449515,
+        "support": 879.0
+      },
+      "sad": {
+        "precision": 0.560790273556231,
+        "recall": 0.6212121212121212,
+        "f1-score": 0.5894568690095847,
+        "support": 594.0
+      },
+      "surprise": {
+        "precision": 0.8341708542713567,
+        "recall": 0.7980769230769231,
+        "f1-score": 0.8157248157248157,
+        "support": 416.0
+      },
+      "neutral": {
+        "precision": 0.6982055464926591,
+        "recall": 0.6837060702875399,
+        "f1-score": 0.6908797417271993,
+        "support": 626.0
+      },
+      "accuracy": 0.7174700473669546,
+      "macro avg": {
+        "precision": 0.7120932277269445,
+        "recall": 0.7100945009387367,
+        "f1-score": 0.7106713971070315,
+        "support": 3589.0
+      },
+      "weighted avg": {
+        "precision": 0.7201069900606393,
+        "recall": 0.7174700473669546,
+        "f1-score": 0.7183433461075774,
+        "support": 3589.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        313,
+        6,
+        49,
+        15,
+        68,
+        6,
+        34
+      ],
+      [
+        7,
+        42,
+        3,
+        1,
+        2,
+        0,
+        0
+      ],
+      [
+        60,
+        3,
+        298,
+        8,
+        95,
+        28,
+        36
+      ],
+      [
+        15,
+        1,
+        7,
+        793,
+        23,
+        16,
+        24
+      ],
+      [
+        56,
+        3,
+        59,
+        16,
+        369,
+        6,
+        85
+      ],
+      [
+        15,
+        0,
+        39,
+        17,
+        7,
+        332,
+        6
+      ],
+      [
+        34,
+        1,
+        35,
+        24,
+        94,
+        10,
+        428
+      ]
+    ],
+    "confusion_matrix_normalized": [
+      [
+        0.6374745417515275,
+        0.012219959266802444,
+        0.09979633401221996,
+        0.03054989816700611,
+        0.1384928716904277,
+        0.012219959266802444,
+        0.06924643584521385
+      ],
+      [
+        0.12727272727272726,
+        0.7636363636363637,
+        0.05454545454545454,
+        0.01818181818181818,
+        0.03636363636363636,
+        0.0,
+        0.0
+      ],
+      [
+        0.11363636363636363,
+        0.005681818181818182,
+        0.5643939393939394,
+        0.015151515151515152,
+        0.17992424242424243,
+        0.05303030303030303,
+        0.06818181818181818
+      ],
+      [
+        0.017064846416382253,
+        0.0011376564277588168,
+        0.007963594994311717,
+        0.9021615472127418,
+        0.026166097838452786,
+        0.01820250284414107,
+        0.027303754266211604
+      ],
+      [
+        0.09427609427609428,
+        0.005050505050505051,
+        0.09932659932659933,
+        0.026936026936026935,
+        0.6212121212121212,
+        0.010101010101010102,
+        0.14309764309764308
+      ],
+      [
+        0.036057692307692304,
+        0.0,
+        0.09375,
+        0.040865384615384616,
+        0.016826923076923076,
+        0.7980769230769231,
+        0.014423076923076924
+      ],
+      [
+        0.054313099041533544,
+        0.001597444089456869,
+        0.05591054313099041,
+        0.038338658146964855,
+        0.1501597444089457,
+        0.01597444089456869,
+        0.6837060702875399
+      ]
+    ]
+  },
+  "speech": {
+    "selected_candidate": "Baseline (Exp 0)",
+    "baseline_test_accuracy": 0.75,
+    "improved_test_accuracy": 0.75,
+    "baseline_macro_f1": 0.7377356926059627,
+    "improved_macro_f1": 0.7377356926059627,
+    "happy_improved": false,
+    "sad_improved": false,
+    "model_replaced": false,
+    "test_metrics": {
+      "accuracy": 0.75,
+      "macro_f1": 0.7377356926059627,
+      "weighted_f1": 0.7385405360931345,
+      "report_dict": {
+        "angry": {
+          "precision": 0.8974358974358975,
+          "recall": 0.875,
+          "f1-score": 0.8860759493670886,
+          "support": 40.0
+        },
+        "disgust": {
+          "precision": 0.9166666666666666,
+          "recall": 0.825,
+          "f1-score": 0.868421052631579,
+          "support": 40.0
+        },
+        "fear": {
+          "precision": 0.6727272727272727,
+          "recall": 0.925,
+          "f1-score": 0.7789473684210526,
+          "support": 40.0
+        },
+        "happy": {
+          "precision": 0.7407407407407407,
+          "recall": 0.5,
+          "f1-score": 0.5970149253731343,
+          "support": 40.0
+        },
+        "neutral": {
+          "precision": 0.5714285714285714,
+          "recall": 1.0,
+          "f1-score": 0.7272727272727273,
+          "support": 20.0
+        },
+        "sad": {
+          "precision": 0.8421052631578947,
+          "recall": 0.4,
+          "f1-score": 0.5423728813559322,
+          "support": 40.0
+        },
+        "surprise": {
+          "precision": 0.6938775510204082,
+          "recall": 0.85,
+          "f1-score": 0.7640449438202247,
+          "support": 40.0
+        },
+        "accuracy": 0.75,
+        "macro avg": {
+          "precision": 0.7621402804539217,
+          "recall": 0.7678571428571429,
+          "f1-score": 0.7377356926059627,
+          "support": 260.0
+        },
+        "weighted avg": {
+          "precision": 0.7768104119174101,
+          "recall": 0.75,
+          "f1-score": 0.7385405360931345,
+          "support": 260.0
+        }
+      },
+      "report_str": "              precision    recall  f1-score   support\n\n       angry       0.90      0.88      0.89        40\n     disgust       0.92      0.82      0.87        40\n        fear       0.67      0.93      0.78        40\n       happy       0.74      0.50      0.60        40\n     neutral       0.57      1.00      0.73        20\n         sad       0.84      0.40      0.54        40\n    surprise       0.69      0.85      0.76        40\n\n    accuracy                           0.75       260\n   macro avg       0.76      0.77      0.74       260\nweighted avg       0.78      0.75      0.74       260\n",
+      "confusion_matrix": [
+        [
+          35,
+          2,
+          0,
+          0,
+          2,
+          0,
+          1
+        ],
+        [
+          1,
+          33,
+          0,
+          1,
+          1,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          37,
+          1,
+          0,
+          2,
+          0
+        ],
+        [
+          3,
+          0,
+          5,
+          20,
+          1,
+          1,
+          10
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          20,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          13,
+          0,
+          11,
+          16,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          5,
+          0,
+          0,
+          34
+        ]
+      ],
+      "confusion_matrix_normalized": [
+        [
+          0.875,
+          0.05,
+          0.0,
+          0.0,
+          0.05,
+          0.0,
+          0.025
+        ],
+        [
+          0.025,
+          0.825,
+          0.0,
+          0.025,
+          0.025,
+          0.0,
+          0.1
+        ],
+        [
+          0.0,
+          0.0,
+          0.925,
+          0.025,
+          0.0,
+          0.05,
+          0.0
+        ],
+        [
+          0.075,
+          0.0,
+          0.125,
+          0.5,
+          0.025,
+          0.025,
+          0.25
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.325,
+          0.0,
+          0.275,
+          0.4,
+          0.0
+        ],
+        [
+          0.0,
+          0.025,
+          0.0,
+          0.125,
+          0.0,
+          0.0,
+          0.85
+        ]
+      ]
+    }
+  },
+  "text_face": {
+    "status": "not_available",
+    "reason": "Matched multimodal evaluation dataset is not available in the project. Single-modality benchmark datasets (RAVDESS audio, FER2013 images, GoEmotions text) do not contain aligned triplets for identical test samples."
+  },
+  "text_speech": {
+    "status": "not_available",
+    "reason": "Matched multimodal evaluation dataset is not available in the project. Single-modality benchmark datasets (RAVDESS audio, FER2013 images, GoEmotions text) do not contain aligned triplets for identical test samples."
+  },
+  "face_speech": {
+    "status": "not_available",
+    "reason": "Matched multimodal evaluation dataset is not available in the project. Single-modality benchmark datasets (RAVDESS audio, FER2013 images, GoEmotions text) do not contain aligned triplets for identical test samples."
+  },
+  "text_face_speech": {
+    "status": "not_available",
+    "reason": "Matched multimodal evaluation dataset is not available in the project. Single-modality benchmark datasets (RAVDESS audio, FER2013 images, GoEmotions text) do not contain aligned triplets for identical test samples."
+  }
+}

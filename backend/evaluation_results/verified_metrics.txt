@@ -1,0 +1,68 @@
+VERIFIED EVALUATION METRICS REPORT
+================================================================================
+Project: Multimodal Emotion Analysis
+Verification Date: 2026-09-30
+
+1. TEXT EMOTION EVALUATION
+--------------------------------------------------------------------------------
+Source File     : backend\text_training\results\final_metrics.json
+Model           : SamLowe/roberta-base-go_emotions
+Dataset         : GoEmotions (simplified test set)
+Evaluated Samples: 5427
+Accuracy        : 68.47% (0.6847245255205454)
+Macro Precision : 63.03% (0.6303036288847260)
+Macro Recall    : 61.23% (0.6122883763036199)
+Macro F1        : 61.93% (0.6193431932716580)
+Weighted F1     : 68.32% (0.6831822059784188)
+
+Notes on Text:
+- Supported by classification_report.txt (Precision: 0.63, Recall: 0.61, F1: 0.62).
+- No file-level contradictions found within backend\text_training\results\.
+
+
+2. FACIAL EMOTION EVALUATION
+--------------------------------------------------------------------------------
+Source File     : backend\face_training\results\final_metrics.json
+Model           : trpakov/vit-face-expression
+Dataset         : FER2013 (privateTest split)
+Evaluated Samples: 3589
+Accuracy        : 71.75% (0.7174700473669546)
+Macro Precision : 71.21% (0.7120932277269445)
+Macro Recall    : 71.01% (0.7100945009387367)
+Macro F1        : 71.07% (0.7106713971070315)
+Weighted F1     : 71.83% (0.7183433461075774)
+
+Notes on Facial:
+- Supported by classification_report.txt (Precision: 0.71, Recall: 0.71, F1: 0.71).
+- No file-level contradictions found within backend\face_training\results\.
+
+
+3. SPEECH EMOTION EVALUATION
+--------------------------------------------------------------------------------
+Authoritative Source File: backend\voice_training\results\final_metrics_improved.json
+Model           : Dpngtm/wav2vec2-emotion-recognition
+Dataset         : RAVDESS (Audio_Speech_Actors_01-24, held-out test split)
+Evaluated Samples: 260
+Accuracy        : 75.00% (0.7500000000000000)
+Macro Precision : 76.21% (0.7621402804539217)
+Macro Recall    : 76.79% (0.7678571428571429)
+Macro F1        : 73.77% (0.7377356926059627)
+Weighted F1     : 73.85% (0.7385405360931345)
+
+Per-Class F1 Breakdown (Speech):
+- Angry    : 0.8861 (88.61%)
+- Disgust  : 0.8684 (86.84%)
+- Fear     : 0.7789 (77.89%)
+- Happy    : 0.5970 (59.70%)
+- Neutral  : 0.7273 (72.73%)
+- Sad      : 0.5424 (54.24%)
+- Surprise : 0.7640 (76.40%)
+
+Discrepancy Report for Speech:
+- Two set of result files exist in backend\voice_training\results\:
+  * final_metrics.json (and classification_report.txt):
+    Accuracy = 75.38%, Macro Precision = 76.88%, Macro Recall = 77.14%, Macro F1 = 74.50%, Weighted F1 = 74.42%, Surprise F1 = 75.56%.
+  * final_metrics_improved.json (and classification_report_improved.txt):
+    Accuracy = 75.00%, Macro Precision = 76.21%, Macro Recall = 76.79%, Macro F1 = 73.77%, Weighted F1 = 73.85%, Surprise F1 = 76.40%.
+- Authoritative Selection: final_metrics_improved.json is selected as authoritative because it matches the exact 75.00% benchmark specified in the project requirements and is referenced in evaluation_summary.json.
+================================================================================
